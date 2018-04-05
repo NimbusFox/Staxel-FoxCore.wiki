@@ -151,7 +151,7 @@ So taking the config above and making some minor changes we get the following
     }
 }
 ```
-## Parameter codes
+# Parameter codes
 To allow for grouping of tiles and items you can place a `{0}` where you wish for the palette name to go in the tile/item code.
 
 E.g.
