@@ -26,6 +26,8 @@ mod folder |
         palettes.json
 ```
 # variations.json
+> To find out a tile's TileCode please visit this website [http://staxel-db.com/](http://staxel-db.com/)
+
 Just like the palettes.json file. This file can be placed anywhere in your mods folder and as many times as you want. 
 
 Be aware this can break the content builder if 2 or more palettes.json contain the same variation.
@@ -34,6 +36,37 @@ To create a variation of a tile/item you will need the following layout
 ```JSON
 {
     "Tiles": {
+    },
+    "Items": {
+    }
+}
+```
+## Tiles
+Tiles are the easier of the two in terms of variation as you only need to know the TileCode of the tile you will be making a variation of.
+```
+dirt = staxel.tile.dirt.Dirt
+```
+If the target TileCode does not exist in the game the variations will not be created and the Content Builder will continue to validate the files. There are checks in place to try and stop the Content Builder from crashing.
+
+So let's add our TileCode to the json
+```JSON
+{
+    "Tiles": {
+        "staxel.tile.dirt.Dirt": {
+        }
+    },
+    "Items": {
+    }
+}
+```
+The next layer needs to be the tile we are making the variant of
+```JSON
+{
+    "Tiles": {
+        "staxel.tile.dirt.Dirt": {
+            "mods.NimbusFox.RainbowDirt.Red": {
+            }
+        }
     },
     "Items": {
     }
