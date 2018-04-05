@@ -54,8 +54,6 @@ So let's add our TileCode to the json
     "Tiles": {
         "staxel.tile.dirt.Dirt": {
         }
-    },
-    "Items": {
     }
 }
 ```
@@ -67,8 +65,25 @@ The next layer needs to be the tile we are making the variant of
             "mods.NimbusFox.RainbowDirt.Red": {
             }
         }
-    },
-    "Items": {
     }
 }
 ```
+Now you will need to find the colors you are going to replace and create a palette which we will call rainbowRed for now.
+Once you have created the rainbowRed palette we will then add it to our new variation
+```JSON
+{
+    "Tiles": {
+        "staxel.tile.dirt.Dirt": {
+            "mods.NimbusFox.RainbowDirt.Red": {
+                "Palettes": [
+                    "rainbowRed"
+                ]
+            }
+        }
+    }
+}
+```
+Now run the content builder and a new folder will appear once the Content builder is done and you will now have red dirt in the world of Staxel which you can spawn with `/spawnTile mods.NimbusFox.RainbowDirt.Red`
+
+This will cause the new tile to spawn into your inventory.
+
