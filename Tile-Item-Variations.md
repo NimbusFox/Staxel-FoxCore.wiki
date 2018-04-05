@@ -1,3 +1,16 @@
+# Table Of Contents
+[Overview](#overview)
+
+[palettes.json](#palettesjson)
+
+[variations.json](#variationsjson)
+
+[Parameter Codes](#parameter-codes)
+
+[Example Files](#example-files)
+
+[Example Images](#example-images)
+
 # Overview
 The variations system in the Fox Core mod allows content modders to make multiple variations of their content without having to go into a voxel editor to change the colors whilst also grouping tiles/items together when overriding their properties.
 
