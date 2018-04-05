@@ -87,3 +87,52 @@ Now run the content builder and a new folder will appear once the Content builde
 
 This will cause the new tile to spawn into your inventory.
 
+Keep in mind "Palettes" is case sensitive and must have the capital P at the beginning.
+
+Palettes can have as many palettes as you wish as long as you spell the palette name correctly as this is also case sensitive.
+
+There is also a optional property you can add to this file. `Overrides` acts as if it is the actual tile/item file and places in properties on top of the base tile properties that get imported for the new object. This allows you to set selling prices and other such settings. I would recommend following [http://wiki.playstaxel.com/Modding](http://wiki.playstaxel.com/Modding) if you have never added in a tile/item before and any property that they offer in the wiki is available to be placed in the overrides section
+
+```JSON
+{
+    "Tiles": {
+        "staxel.tile.dirt.Dirt": {
+            "mods.NimbusFox.RainbowDirt.Red": {
+                "Palettes": [
+                    "rainbowRed"
+                ],
+                "Overrides": {
+                    "Property": "Value"
+                }
+            }
+        }
+    }
+}
+```
+
+## Items
+Just like the tutorial above for Tiles it is very similar
+
+The only difference is that items requires it's config location
+
+E.g.
+```
+Pickaxe = staxel/item/harvesting/Pickaxe.item
+```
+So taking the config above and making some minor changes we get the following
+```JSON
+{
+    "Items": {
+        "staxel/item/harvesting/Pickaxe.item": {
+            "mods.NimbusFox.Red.Pickaxe": {
+                "Palettes": [
+                    "rainbowRed"
+                ],
+                "Overrides": {
+                    "Property": "Value"
+                }
+            }
+        }
+    }
+}
+```
