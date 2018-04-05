@@ -1,6 +1,8 @@
 # Overview
 The variations system in the Fox Core mod allows content modders to make multiple variations of their content without having to go into a voxel editor to change the colors whilst also grouping tiles/items together when overriding their properties.
 
+The following files are case sensitive. palettes.json and variations.json must be lower case
+
 # palettes.json
 To create color variations you will need to create a palette for the variation.
 
@@ -130,6 +132,79 @@ So taking the config above and making some minor changes we get the following
                 ],
                 "Overrides": {
                     "Property": "Value"
+                }
+            }
+        }
+    }
+}
+```
+## Parameter codes
+To allow for grouping of tiles and items you can place a `{0}` where you wish for the palette name to go in the tile/item code.
+
+E.g.
+```
+mods.NimbusFox.{0}Pickaxe = mods.NimbusFox.rainbowRedPickaxe
+mods.NimbusFox.rainbowDirt.{0} = mods.NimbusFox.randowDirt.rainbowRed
+```
+# Example files
+## palettes.json
+```JSON
+{
+    "Diamond": {
+        "A2A5A6": "5DBFE0",
+        "909698": "3598B9"
+    },
+    "Ruby": {
+        "A2A5A6": "f44b54",
+        "909698": "c42d35"
+    },
+    "Emerald": {
+        "A2A5A6": "5dea6b",
+        "909698": "36bc44"
+    },
+    "Topaz": {
+        "A2A5A6": "eae864",
+        "909698": "bab830"
+    },
+    "Amethyst": {
+        "A2A5A6": "d15bef",
+        "909698": "a01bc1"
+    },
+    "Amber": {
+        "A2A5A6": "efaf40",
+        "909698": "e2950f"
+    }
+}
+```
+## variations.json
+```JSON
+{
+    "Tiles": {
+        "mods.NimbusFox.WorldEdit.Maxigregrze.frame.default.corner.Down": {
+            "mods.NimbusFox.WorldEdit.frame.ruby.corner.down": {
+                "Palettes": [
+                    "Ruby"
+                ]
+            }
+        }
+    },
+    "Items": {
+        "staxel/item/harvesting/Pickaxe.item": {
+            "mods.NimbusFox.{0}Pickaxe": {
+                "Palettes": [
+                    "Diamond",
+                    "Ruby",
+                    "Emerald",
+                    "Topaz",
+                    "Amethyst",
+                    "Amber"
+                ],
+                "Overrides": {
+                    "pricing": {
+                        "buyable": true,
+                        "sellPrice": 240,
+                        "value": 800
+                    }
                 }
             }
         }
