@@ -157,7 +157,7 @@ To allow for grouping of tiles and items you can place a `{0}` where you wish fo
 E.g.
 ```
 mods.NimbusFox.{0}Pickaxe = mods.NimbusFox.rainbowRedPickaxe
-mods.NimbusFox.rainbowDirt.{0} = mods.NimbusFox.randowDirt.rainbowRed
+mods.NimbusFox.rainbowDirt.{0} = mods.NimbusFox.rainbowDirt.rainbowRed
 ```
 # Example files
 ## palettes.json
